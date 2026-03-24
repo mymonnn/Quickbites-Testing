@@ -1,0 +1,11 @@
+npx playwright codegen <url>
+npx playwright test tests/<filename> --headed
+
+Generate script for User Interface:
+npx playwright codegen --channel=msedge https://quickbites-website.vercel.app?table=
+
+Generate script for Admin Dashboard:
+npx playwright codegen --channel=msedge https://quickbites-dashboard.vercel.app
+
+Execute all test cases:
+npx playwright test --project="Microsoft Edge" --headed --workers=1
